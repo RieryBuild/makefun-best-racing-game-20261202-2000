@@ -1,0 +1,26 @@
+/* FROZEN LIGHTHOUSE GP — style.css: the page around the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0e1c2c; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e8f4ff;
+}
+main { text-align: center; padding: 12px; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  background: #274b63;
+}
+#status {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #9fd0e8;
+  letter-spacing: 0.02em;
+}
